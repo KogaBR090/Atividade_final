@@ -1,0 +1,94 @@
+main > h2 {
+  margin-bottom: 0.35rem;
+}
+
+main > p.subtitulo {
+  color: var(--cor-texto-suave);
+  margin-bottom: 2rem;
+}
+
+.contato-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  max-width: 540px;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: var(--sombra);
+  margin-top: 1.5rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.campo label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--cor-texto);
+}
+
+.campo input,
+.campo textarea {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  transition:
+    border-color var(--transicao),
+    box-shadow var(--transicao),
+    background-color 0.4s,
+    color 0.4s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--cor-destaque);
+  box-shadow: 0 0 0 3px rgba(155, 17, 17, 0.12);
+}
+
+body.dark .campo input:focus,
+body.dark .campo textarea:focus {
+  box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.15);
+}
+
+.campo textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contato-form .btn {
+  align-self: flex-start;
+  margin-top: 0.25rem;
+}
+
+#form-feedback {
+  margin-top: 0.5rem;
+  padding: 0.7rem 1rem;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background-color: #fde8e8;
+  color: #7a0000;
+  border: 1px solid #f5b8b8;
+}
+
+body.dark #form-feedback {
+  background-color: #2e1111;
+  color: #ffbbbb;
+  border-color: #5c2222;
+}
+
+@media (max-width: 600px) {
+  .contato-form {
+    padding: 1.25rem;
+  }
+}

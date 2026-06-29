@@ -1,0 +1,73 @@
+main > h2 {
+  margin-bottom: 0.35rem;
+}
+
+.projetos-vazio {
+  margin-top: 2rem;
+  padding: 2.5rem 2rem;
+  background: var(--cor-superficie);
+  border: 1px dashed var(--cor-borda);
+  border-radius: 12px;
+  color: var(--cor-texto-suave);
+  text-align: center;
+  font-size: 1rem;
+}
+
+.projetos-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.projeto-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-card);
+  overflow: hidden;
+  transition: all var(--transicao);
+  box-shadow: var(--sombra);
+}
+
+.projeto-card:hover {
+  border-color: var(--cor-destaque);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.card-conteudo {
+  padding: 1.25rem;
+  flex: 1;
+}
+
+.card-tag {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: var(--cor-destaque-claro);
+  color: var(--cor-destaque);
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.card-titulo {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--cor-texto);
+  margin-bottom: 0.5rem;
+}
+
+.card-descricao {
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 480px) {
+  .projetos-grade {
+    grid-template-columns: 1fr;
+  }
+}
